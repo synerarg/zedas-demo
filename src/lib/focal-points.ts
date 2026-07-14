@@ -16,7 +16,7 @@ export const FOCAL_POINTS: { region: string; entries: CountryFocalPoint[] }[] = 
   ]},
   { region: 'Africa', entries: [
     { country: 'Kenya',        iso3: 'KEN', names: ['Scholastica Ngari'] },
-    { country: 'Ethiopia',     iso3: 'ETH', names: ['Beza Abrham Tamiru', 'Betelhem'] },
+    { country: 'Ethiopia',     iso3: 'ETH', names: ['Beza Abrham Tamiru', 'Betelhem Ermyas Weldemichel', 'Meron Yohannes'] },
     { country: 'Ghana',        iso3: 'GHA', names: ['Dr. Blissbern Appiagyei Osei-Owusu', 'Lydia Otoo Amponsah', 'Enoch Yeboah Agyepong'] },
     { country: 'South Africa', iso3: 'ZAF', names: ['Namisha Muthraparsad', 'Nicolette Vermaak'] },
     { country: 'Tanzania',     iso3: 'TZA', names: ['Dr. Josephine Donald Mremi'] },
