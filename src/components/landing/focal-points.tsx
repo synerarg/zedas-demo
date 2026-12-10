@@ -25,7 +25,7 @@ export default function FocalPoints() {
             The people behind the pilot
           </h2>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-            The pilot is powered by focal points across the DFC National Network.
+            The pilot is powered by focal points across the National Danida Fellows Networks.
           </p>
         </Reveal>
 

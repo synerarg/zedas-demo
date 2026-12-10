@@ -1,5 +1,5 @@
 // src/lib/focal-points.ts
-// Source: DFC National Network roster. Names only — emails/affiliations omitted on purpose.
+// Source: National Danida Fellows Networks roster. Names only — emails/affiliations omitted on purpose.
 export interface CountryFocalPoint { country: string; iso3: string; names: string[]; }
 
 export const PROJECT_LEAD = {
